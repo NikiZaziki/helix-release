@@ -1,2 +1,2 @@
 # helix-release
-Helix Browser Releases
+Helix Release
